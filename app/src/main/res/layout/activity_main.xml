@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Harita -->
+    <org.osmdroid.views.MapView
+        android:id="@+id/osmMapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Butonlar -->
+    <TextView
+        android:id="@+id/aracbilgisi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="72dp"
+        android:text="gezinik"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:layout_editor_absoluteX="5dp" />
+
+    <LinearLayout
+        android:id="@+id/bottomLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@android:color/transparent"
+        android:weightSum="3"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnStart"
+            android:layout_width="1dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/buttonbasla"
+            android:text="Başla" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnmenu"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/buttonmenu"
+            android:text="Menu"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnStop"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/buttonbitir"
+            android:text="Çıkış" />
+    </LinearLayout>
+    <!-- Ekranın Üst Ortasındaki Gösterge Paneli (Yatay Sıralama) -->
+    <LinearLayout
+        android:id="@+id/dashboardLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="11dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- 1. SOLDA: Canlı Hız Göstergesi -->
+        <TextView
+            android:id="@+id/tvSpeed"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_circle"
+            android:gravity="center"
+            android:text="0\nkm/h"
+            android:textColor="#000000"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:elevation="6dp"/>
+
+        <!-- 2. ORTADA: G-Sensor Göstergesi -->
+        <!--<FrameLayout
+            android:id="@+id/gSensorDial"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/bg_circle"
+            android:elevation="6dp">-->
+
+            <!-- İbre (Boyu 26dp yapıldı ki 54dp'lik dairenin tam merkezinden dönsün) -->
+        <!--<View
+            android:id="@+id/needle"
+            android:layout_width="2dp"
+            android:layout_height="26dp"
+            android:layout_gravity="center_horizontal"
+            android:background="#FF0000"
+            android:transformPivotX="1dp"
+            android:transformPivotY="26dp"
+            android:rotation="90" />
+    </FrameLayout>-->
+
+    <!-- 3. SAĞDA: Toplam Mesafe Göstergesi -->
+        <TextView
+            android:id="@+id/tvDistance"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_circle"
+            android:gravity="center"
+            android:text="0\nm"
+            android:textColor="#000000"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:elevation="6dp"/>
+        <TextView
+            android:id="@+id/tvTriptime"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_circle"
+            android:gravity="center"
+            android:text="0\ndk"
+            android:textColor="#000000"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:elevation="6dp"/>
+        <TextView
+            android:id="@+id/odemebilgisi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:text=""
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:textSize="20sp"
+            tools:layout_editor_absoluteX="5dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

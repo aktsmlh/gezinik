@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/TripList"
+        android:title="Gezintiler" />
+    <item
+        android:id="@+id/VehicleList"
+        android:title="Araçlar" />
+    <item
+        android:id="@+id/rapor"
+        android:title="Rapor Al" />
+    <item
+        android:id="@+id/importfile"
+        android:title="İçe Aktar" />
+    <item
+        android:id="@+id/exportfile"
+        android:title="Dışa Aktar" />
+</menu>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <!-- İçi hafif saydam beyaz -->
+    <solid android:color="#AAFFFFFF"/>
+    <!-- Dışına ince, koyu renkli bir çerçeve -->
+    <stroke android:width="2dp" android:color="#55000000"/>
+</shape>
